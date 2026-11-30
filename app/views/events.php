@@ -59,5 +59,8 @@ require __DIR__ . '/layout_start.php';
     </div>
 </div>
 
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+    crossorigin="anonymous" defer></script>
 <script src="js/event-search.js" defer></script>
 <?php require __DIR__ . '/layout_end.php'; ?>
